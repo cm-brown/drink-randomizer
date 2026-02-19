@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Public API Project</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+
+</head>
+
+<body>
+<h1>TIME TO DRINK!</h1>
+
+<div class="card">
+    <img src="<%= result.drinks[0].strDrinkThumb %>/small" alt="Drink image">
+    <h2 class="Dtitle"><%= result.drinks[0].strDrink%></h2>
+    <h2>Ingredients:</h2>
+    <%# Loop over ingredients. There will always be a max of 15.%>
+    <ul>
+        <% for (let i=1; i <= 15; i++) { %>
+            <% if (result.drinks[0][`strIngredient${i}`]) { %>
+                <li>
+                    <%= result.drinks[0][`strMeasure${i}`] %> <%= result.drinks[0][`strIngredient${i}`]%>
+                </li>
+            <% } %>
+        <% } %>
+    </ul>
+    <h2>Instructions:</h2>
+    <p><%= result.drinks[0].strInstructions%></p>
+</div>
+</body>
+</html>

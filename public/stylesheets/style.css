@@ -1,0 +1,40 @@
+
+body {
+    font-family: "Jost", sans-serif;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #faebd7;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    margin-top: 80px;
+}
+
+p {
+
+}
+
+.Dtitle {
+    font-size: 1.75rem;
+}
+
+.card {
+    background-color: #D0A98F;
+    color: #4D243D;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    padding : 30px;
+    margin : 10px;
+    border-radius: 25px;
+}
